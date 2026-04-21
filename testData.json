@@ -1,0 +1,44 @@
+{
+  "courses": [
+    {
+      "title": "Introduction to Node.js",
+      "description": "Learn the basics of Node.js and build your first server applications",
+      "instructor_name": "John Smith",
+      "price": 49.99,
+      "category": "Backend Development",
+      "enrolled": 150
+    },
+    {
+      "title": "Advanced MongoDB",
+      "description": "Master MongoDB and become an expert in NoSQL databases",
+      "instructor_name": "Sarah Johnson",
+      "price": 79.99,
+      "category": "Database",
+      "enrolled": 85
+    },
+    {
+      "title": "Express.js Mastery",
+      "description": "Build scalable web applications with Express.js framework",
+      "instructor_name": "Mike Davis",
+      "price": 59.99,
+      "category": "Backend Development",
+      "enrolled": 200
+    },
+    {
+      "title": "REST API Design",
+      "description": "Design and implement professional REST APIs",
+      "instructor_name": "Emily Brown",
+      "price": 69.99,
+      "category": "Web Development",
+      "enrolled": 120
+    },
+    {
+      "title": "JavaScript Fundamentals",
+      "description": "Complete JavaScript course from basics to advanced concepts",
+      "instructor_name": "Alex Chen",
+      "price": 39.99,
+      "category": "Frontend Development",
+      "enrolled": 300
+    }
+  ]
+}
